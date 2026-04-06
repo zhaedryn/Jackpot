@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jackpot — Kinji Hakari</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <main class="page">
+    <header class="site-header">
+      <h1>Jackpot — Kinji Hakari</h1>
+      <p class="subtitle">Gire as roletas e tente a sorte — mensagens temáticas do Kinji Hakari.</p>
+    </header>
+
+    <section class="machine">
+      <div class="reels" aria-live="polite">
+        <div class="reel" id="reel0">🎰</div>
+        <div class="reel" id="reel1">🎰</div>
+        <div class="reel" id="reel2">🎰</div>
+      </div>
+
+      <div class="controls">
+        <button id="spinBtn" class="spin">GIRAR</button>
+        <div class="info">
+          <div>Créditos: <span id="credits">100</span></div>
+          <div id="message" class="message" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>Sobre</h2>
+      <p>Esta página apresenta um mini-jackpot inspirado no personagem Kinji Hakari (referência textual apenas). Para adicionar uma imagem do personagem, coloque-a em <code>assets/</code> e substitua o placeholder conforme as instruções em <code>README_ASSETS.md</code>.</p>
+    </section>
+
+    <footer class="site-footer">Criado como demo — sem imagens protegidas incluídas.</footer>
+  </main>
+
+  <script src="jackpot.js"></script>
+</body>
+</html>

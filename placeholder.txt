@@ -1,0 +1,5 @@
+PASTA DE ASSETS
+
+Coloque aqui imagens ou outros arquivos estáticos que queira usar na página.
+
+Exemplo: assets/kinji.png
